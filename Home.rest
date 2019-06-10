@@ -115,3 +115,9 @@ These are mostly the same as existing roles, but with a couple of limitations:
 
 The directory name of the role is used as the role name, so therefore the directory name must comply with the
 above rules or not be usable.
+
+.. note::
+
+    For roles imported into Galaxy directly from a GitHub repository, setting the ``role_name`` value in the role's
+    metadata overrides the role name used by Galaxy. For collections, that value is ignored. When importing a
+    collection, Galaxy uses the role directory as the name of the role and ignores the ``role_name`` metadata value.
